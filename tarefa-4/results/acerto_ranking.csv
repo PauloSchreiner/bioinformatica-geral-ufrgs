@@ -1,0 +1,6 @@
+cond,top1,top5,top10
+vina/flex,5,5,5
+vina/flexres,5,5,5
+vina/rigid,5,5,5
+vinardo/flex,2,5,5
+vinardo/rigid,5,5,5
